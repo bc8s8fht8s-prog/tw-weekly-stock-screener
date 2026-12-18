@@ -1,27 +1,17 @@
 {
-    "update_time": "2026-12-18 12:31:57",
+    "update_time": "2026-12-18 15:12:15",
     "scan_count": 1925,
-    "count": 281,
+    "count": 316,
     "stocks": [
         {
             "code": "1215",
             "name": "卜蜂",
             "market": "上市",
             "industry": "食品工業",
-            "close": 104.5,
+            "close": 105.0,
             "high": 103.5,
-            "change_percent": 1.46,
-            "osc": 0.767
-        },
-        {
-            "code": "1232",
-            "name": "大統益",
-            "market": "上市",
-            "industry": "食品工業",
-            "close": 178.5,
-            "high": 177.5,
-            "change_percent": 1.42,
-            "osc": 1.953
+            "change_percent": 1.94,
+            "osc": 0.799
         },
         {
             "code": "1256",
@@ -48,100 +38,120 @@
             "name": "漢來美食",
             "market": "上櫃",
             "industry": "觀光餐旅",
-            "close": 170.5,
+            "close": 170.0,
             "high": 168.5,
-            "change_percent": 3.65,
-            "osc": -1.467
+            "change_percent": 3.34,
+            "osc": -1.499
         },
         {
             "code": "1319",
             "name": "東陽",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 73.2,
+            "close": 73.4,
             "high": 70.4,
-            "change_percent": 6.86,
-            "osc": -0.474
+            "change_percent": 7.15,
+            "osc": -0.462
         },
         {
             "code": "1323",
             "name": "永裕",
             "market": "上市",
             "industry": "塑膠工業",
-            "close": 22.9,
+            "close": 22.85,
             "high": 22.8,
-            "change_percent": 1.33,
-            "osc": 0.096
+            "change_percent": 1.11,
+            "osc": 0.093
         },
         {
             "code": "1339",
             "name": "昭輝",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 37.9,
+            "close": 37.55,
             "high": 37.45,
-            "change_percent": 2.29,
-            "osc": -0.508
+            "change_percent": 1.35,
+            "osc": -0.53
+        },
+        {
+            "code": "1414",
+            "name": "東和",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 17.6,
+            "high": 17.5,
+            "change_percent": 3.83,
+            "osc": -0.022
         },
         {
             "code": "1437",
             "name": "勤益控",
             "market": "上市",
             "industry": "其他業",
-            "close": 30.1,
+            "close": 30.15,
             "high": 29.65,
-            "change_percent": 4.15,
-            "osc": -0.209
+            "change_percent": 4.33,
+            "osc": -0.206
         },
         {
-            "code": "1438",
-            "name": "三地開發",
+            "code": "1442",
+            "name": "名軒",
             "market": "上市",
             "industry": "建材營造業",
-            "close": 20.7,
-            "high": 20.15,
-            "change_percent": 4.02,
-            "osc": 0.091
+            "close": 25.45,
+            "high": 25.4,
+            "change_percent": 3.46,
+            "osc": -0.104
         },
         {
-            "code": "1453",
-            "name": "大將",
+            "code": "1449",
+            "name": "佳和",
             "market": "上市",
-            "industry": "建材營造業",
-            "close": 10.3,
-            "high": 10.05,
-            "change_percent": 6.19,
-            "osc": -0.064
+            "industry": "紡織纖維",
+            "close": 10.5,
+            "high": 10.2,
+            "change_percent": 8.02,
+            "osc": -0.205
         },
         {
             "code": "1463",
             "name": "強盛新",
             "market": "上市",
             "industry": "紡織纖維",
-            "close": 17.25,
+            "close": 17.35,
             "high": 16.9,
-            "change_percent": 10.22,
-            "osc": -0.07
+            "change_percent": 10.86,
+            "osc": -0.063
+        },
+        {
+            "code": "1473",
+            "name": "台南",
+            "market": "上市",
+            "industry": "紡織纖維",
+            "close": 15.05,
+            "high": 14.8,
+            "change_percent": 3.79,
+            "osc": -0.295
         },
         {
             "code": "1477",
             "name": "聚陽",
             "market": "上市",
             "industry": "紡織纖維",
-            "close": 293.5,
+            "close": 300.0,
             "high": 283.5,
-            "change_percent": 9.72,
-            "osc": 10.946
+            "change_percent": 12.15,
+            "osc": 11.361
         },
         {
             "code": "1503",
             "name": "士電",
             "market": "上市",
             "industry": "電機機械",
-            "close": 167.5,
+            "close": 166.5,
             "high": 164.0,
-            "change_percent": 7.72,
-            "osc": -3.027
+            "change_percent": 7.07,
+            "osc": -3.091
         },
         {
             "code": "1516",
@@ -158,70 +168,70 @@
             "name": "華城",
             "market": "上市",
             "industry": "電機機械",
-            "close": 599.0,
+            "close": 617.0,
             "high": 540.0,
-            "change_percent": 24.02,
-            "osc": -5.758
+            "change_percent": 27.74,
+            "osc": -4.609
         },
         {
             "code": "1522",
             "name": "堤維西",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 22.15,
+            "close": 21.7,
             "high": 21.45,
-            "change_percent": 8.31,
-            "osc": -0.103
+            "change_percent": 6.11,
+            "osc": -0.132
         },
         {
             "code": "1535",
             "name": "中宇",
             "market": "上市",
             "industry": "電機機械",
-            "close": 42.6,
+            "close": 42.45,
             "high": 42.25,
-            "change_percent": 5.19,
-            "osc": -0.202
+            "change_percent": 4.81,
+            "osc": -0.211
         },
         {
             "code": "1536",
             "name": "和大",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 39.1,
+            "close": 39.15,
             "high": 37.4,
-            "change_percent": 17.42,
-            "osc": -0.589
+            "change_percent": 17.57,
+            "osc": -0.586
         },
         {
             "code": "1580",
             "name": "新麥",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 95.6,
+            "close": 95.3,
             "high": 95.0,
-            "change_percent": 2.8,
-            "osc": 0.788
+            "change_percent": 2.47,
+            "osc": 0.769
         },
         {
             "code": "1584",
             "name": "精剛",
             "market": "上櫃",
             "industry": "其他業",
-            "close": 17.5,
+            "close": 17.4,
             "high": 17.25,
-            "change_percent": 2.34,
-            "osc": 0.104
+            "change_percent": 1.75,
+            "osc": 0.098
         },
         {
             "code": "1591",
             "name": "駿吉-KY",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 52.2,
+            "close": 53.3,
             "high": 45.0,
-            "change_percent": 17.04,
-            "osc": 1.631
+            "change_percent": 19.51,
+            "osc": 1.702
         },
         {
             "code": "1597",
@@ -234,14 +244,24 @@
             "osc": -2.922
         },
         {
+            "code": "1615",
+            "name": "大山",
+            "market": "上市",
+            "industry": "電器電纜",
+            "close": 41.45,
+            "high": 41.35,
+            "change_percent": 3.11,
+            "osc": -0.399
+        },
+        {
             "code": "1720",
             "name": "生達",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 54.6,
+            "close": 54.7,
             "high": 54.1,
-            "change_percent": 2.63,
-            "osc": -0.326
+            "change_percent": 2.82,
+            "osc": -0.319
         },
         {
             "code": "1730",
@@ -258,80 +278,60 @@
             "name": "五鼎",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 30.2,
+            "close": 30.35,
             "high": 30.0,
-            "change_percent": 2.72,
-            "osc": -0.053
+            "change_percent": 3.23,
+            "osc": -0.043
         },
         {
             "code": "1736",
             "name": "喬山",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 107.0,
+            "close": 106.0,
             "high": 103.0,
-            "change_percent": 7.65,
-            "osc": -1.843
-        },
-        {
-            "code": "1776",
-            "name": "展宇",
-            "market": "上市",
-            "industry": "化學工業",
-            "close": 15.6,
-            "high": 15.3,
-            "change_percent": 4.7,
-            "osc": -0.387
+            "change_percent": 6.64,
+            "osc": -1.907
         },
         {
             "code": "1777",
             "name": "生泰",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 72.7,
+            "close": 73.1,
             "high": 72.4,
-            "change_percent": 1.25,
-            "osc": -0.413
+            "change_percent": 1.81,
+            "osc": -0.388
         },
         {
             "code": "1795",
             "name": "美時",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 172.5,
+            "close": 176.5,
             "high": 135.0,
-            "change_percent": 33.2,
-            "osc": -0.364
+            "change_percent": 36.29,
+            "osc": -0.109
         },
         {
             "code": "1817",
             "name": "凱撒衛",
             "market": "上市",
             "industry": "玻璃陶瓷",
-            "close": 40.7,
+            "close": 40.8,
             "high": 40.15,
-            "change_percent": 2.26,
-            "osc": 0.02
-        },
-        {
-            "code": "2027",
-            "name": "大成鋼",
-            "market": "上市",
-            "industry": "鋼鐵工業",
-            "close": 48.05,
-            "high": 47.45,
-            "change_percent": 6.42,
-            "osc": -0.5
+            "change_percent": 2.51,
+            "osc": 0.026
         },
         {
             "code": "2029",
             "name": "盛餘",
             "market": "上市",
             "industry": "鋼鐵工業",
-            "close": 21.5,
+            "close": 21.55,
             "high": 21.45,
-            "change_percent": 0.94,
-            "osc": -0.033
+            "change_percent": 1.17,
+            "osc": -0.03
         },
         {
             "code": "2035",
@@ -348,10 +348,10 @@
             "name": "上銀",
             "market": "上市",
             "industry": "電機機械",
-            "close": 343.0,
+            "close": 348.0,
             "high": 335.5,
-            "change_percent": 19.3,
-            "osc": -2.65
+            "change_percent": 21.04,
+            "osc": -2.331
         },
         {
             "code": "2066",
@@ -368,50 +368,50 @@
             "name": "和泰車",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 558.0,
+            "close": 557.0,
             "high": 548.0,
-            "change_percent": 3.33,
-            "osc": 2.234
+            "change_percent": 3.15,
+            "osc": 2.17
         },
         {
             "code": "2208",
             "name": "台船",
             "market": "上市",
             "industry": "航運業",
-            "close": 16.55,
+            "close": 16.75,
             "high": 16.2,
-            "change_percent": 6.77,
-            "osc": -0.189
+            "change_percent": 8.06,
+            "osc": -0.176
         },
         {
-            "code": "2211",
-            "name": "長榮鋼",
+            "code": "2231",
+            "name": "為升",
             "market": "上市",
-            "industry": "鋼鐵工業",
-            "close": 75.8,
-            "high": 75.2,
-            "change_percent": 4.55,
-            "osc": 0.039
+            "industry": "汽車工業",
+            "close": 80.0,
+            "high": 79.8,
+            "change_percent": 4.03,
+            "osc": -0.589
         },
         {
             "code": "2233",
             "name": "宇隆",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 114.5,
+            "close": 114.0,
             "high": 99.8,
-            "change_percent": 24.86,
-            "osc": -2.56
+            "change_percent": 24.32,
+            "osc": -2.592
         },
         {
-            "code": "2250",
-            "name": "IKKA-KY",
+            "code": "2239",
+            "name": "英利-KY",
             "market": "上市",
             "industry": "汽車工業",
-            "close": 44.9,
-            "high": 44.55,
-            "change_percent": 6.15,
-            "osc": -0.562
+            "close": 13.8,
+            "high": 13.65,
+            "change_percent": 5.34,
+            "osc": -0.264
         },
         {
             "code": "2314",
@@ -424,24 +424,34 @@
             "osc": -0.595
         },
         {
+            "code": "2317",
+            "name": "鴻海",
+            "market": "上市",
+            "industry": "其他電子業",
+            "close": 222.5,
+            "high": 220.0,
+            "change_percent": 8.01,
+            "osc": -4.04
+        },
+        {
             "code": "2345",
             "name": "智邦",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 1830.0,
+            "close": 1840.0,
             "high": 1770.0,
-            "change_percent": 19.22,
-            "osc": -23.643
+            "change_percent": 19.87,
+            "osc": -23.005
         },
         {
             "code": "2347",
             "name": "聯強",
             "market": "上市",
             "industry": "電子通路業",
-            "close": 74.7,
+            "close": 73.9,
             "high": 72.6,
-            "change_percent": 6.11,
-            "osc": -3.006
+            "change_percent": 4.97,
+            "osc": -3.057
         },
         {
             "code": "2348",
@@ -454,14 +464,14 @@
             "osc": -1.409
         },
         {
-            "code": "2357",
-            "name": "華碩",
+            "code": "2352",
+            "name": "佳世達",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 791.0,
-            "high": 783.0,
-            "change_percent": 5.47,
-            "osc": -30.102
+            "close": 27.2,
+            "high": 27.15,
+            "change_percent": 6.46,
+            "osc": -0.375
         },
         {
             "code": "2359",
@@ -498,30 +508,30 @@
             "name": "震旦行",
             "market": "上市",
             "industry": "其他電子業",
-            "close": 52.2,
+            "close": 52.3,
             "high": 51.0,
-            "change_percent": 6.75,
-            "osc": 0.004
+            "change_percent": 6.95,
+            "osc": 0.01
         },
         {
             "code": "2374",
             "name": "佳能",
             "market": "上市",
             "industry": "光電業",
-            "close": 60.3,
+            "close": 58.4,
             "high": 56.3,
-            "change_percent": 17.09,
-            "osc": -0.556
+            "change_percent": 13.4,
+            "osc": -0.677
         },
         {
             "code": "2382",
             "name": "廣達",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 280.5,
+            "close": 281.0,
             "high": 273.0,
-            "change_percent": 7.27,
-            "osc": -6.167
+            "change_percent": 7.46,
+            "osc": -6.135
         },
         {
             "code": "2395",
@@ -538,40 +548,40 @@
             "name": "友通",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 65.3,
+            "close": 65.2,
             "high": 63.5,
-            "change_percent": 8.11,
-            "osc": 0.152
+            "change_percent": 7.95,
+            "osc": 0.146
         },
         {
             "code": "2412",
             "name": "中華電",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 171.0,
+            "close": 172.5,
             "high": 170.0,
-            "change_percent": 1.48,
-            "osc": 1.663
+            "change_percent": 2.37,
+            "osc": 1.758
         },
         {
             "code": "2451",
             "name": "創見",
             "market": "上市",
             "industry": "半導體業",
-            "close": 266.0,
+            "close": 260.5,
             "high": 233.5,
-            "change_percent": 21.74,
-            "osc": -4.925
+            "change_percent": 19.22,
+            "osc": -5.276
         },
         {
             "code": "2459",
             "name": "敦吉",
             "market": "上市",
             "industry": "其他電子業",
-            "close": 59.2,
+            "close": 59.0,
             "high": 58.2,
-            "change_percent": 2.6,
-            "osc": -0.667
+            "change_percent": 2.25,
+            "osc": -0.679
         },
         {
             "code": "2464",
@@ -584,54 +594,74 @@
             "osc": -1.959
         },
         {
+            "code": "2471",
+            "name": "資通",
+            "market": "上市",
+            "industry": "資訊服務業",
+            "close": 95.2,
+            "high": 94.3,
+            "change_percent": 25.26,
+            "osc": 4.22
+        },
+        {
             "code": "2482",
             "name": "連宇",
             "market": "上市",
             "industry": "其他電子業",
-            "close": 13.85,
+            "close": 14.25,
             "high": 13.75,
-            "change_percent": 2.59,
-            "osc": -0.17
+            "change_percent": 5.56,
+            "osc": -0.144
         },
         {
             "code": "2495",
             "name": "普安",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 29.85,
+            "close": 29.8,
             "high": 29.6,
-            "change_percent": 7.37,
-            "osc": -0.673
+            "change_percent": 7.19,
+            "osc": -0.677
+        },
+        {
+            "code": "2545",
+            "name": "皇翔",
+            "market": "上市",
+            "industry": "建材營造業",
+            "close": 31.3,
+            "high": 30.65,
+            "change_percent": 5.92,
+            "osc": -0.162
         },
         {
             "code": "2548",
             "name": "華固",
             "market": "上市",
             "industry": "建材營造業",
-            "close": 108.0,
+            "close": 106.5,
             "high": 101.0,
-            "change_percent": 8.87,
-            "osc": 1.835
+            "change_percent": 7.36,
+            "osc": 1.74
         },
         {
             "code": "2630",
             "name": "亞航",
             "market": "上市",
             "industry": "航運業",
-            "close": 31.9,
+            "close": 32.15,
             "high": 31.25,
-            "change_percent": 12.52,
-            "osc": -1.401
+            "change_percent": 13.4,
+            "osc": -1.385
         },
         {
             "code": "2645",
             "name": "長榮航太",
             "market": "上市",
             "industry": "航運業",
-            "close": 165.0,
+            "close": 164.5,
             "high": 164.0,
-            "change_percent": 8.2,
-            "osc": -1.662
+            "change_percent": 7.87,
+            "osc": -1.694
         },
         {
             "code": "2712",
@@ -644,44 +674,44 @@
             "osc": -0.005
         },
         {
-            "code": "2718",
-            "name": "全心投控",
-            "market": "上櫃",
-            "industry": "建材營造業",
-            "close": 32.75,
-            "high": 32.55,
-            "change_percent": 3.8,
-            "osc": -0.495
-        },
-        {
             "code": "2739",
             "name": "寒舍",
             "market": "上市",
             "industry": "觀光餐旅",
-            "close": 31.7,
+            "close": 31.65,
             "high": 31.15,
-            "change_percent": 4.28,
-            "osc": -0.508
+            "change_percent": 4.11,
+            "osc": -0.512
         },
         {
             "code": "2745",
             "name": "五福",
             "market": "上櫃",
             "industry": "觀光餐旅",
-            "close": 81.0,
+            "close": 80.5,
             "high": 78.3,
-            "change_percent": 6.58,
-            "osc": 0.13
+            "change_percent": 5.92,
+            "osc": 0.099
+        },
+        {
+            "code": "2751",
+            "name": "王座",
+            "market": "上櫃",
+            "industry": "觀光餐旅",
+            "close": 53.7,
+            "high": 53.0,
+            "change_percent": 2.09,
+            "osc": 0.189
         },
         {
             "code": "2849",
             "name": "安泰銀",
             "market": "上市",
             "industry": "金融保險業",
-            "close": 19.9,
+            "close": 19.95,
             "high": 17.4,
-            "change_percent": 18.45,
-            "osc": 0.278
+            "change_percent": 18.75,
+            "osc": 0.281
         },
         {
             "code": "2926",
@@ -698,90 +728,120 @@
             "name": "永邑-KY",
             "market": "上市",
             "industry": "貿易百貨業",
-            "close": 30.05,
+            "close": 30.85,
             "high": 24.5,
-            "change_percent": 35.36,
-            "osc": 0.55
+            "change_percent": 38.96,
+            "osc": 0.601
         },
         {
             "code": "3005",
             "name": "神基",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 113.0,
+            "close": 110.0,
             "high": 105.5,
-            "change_percent": 10.24,
-            "osc": -1.34
+            "change_percent": 7.32,
+            "osc": -1.531
         },
         {
             "code": "3022",
             "name": "威強電",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 91.0,
+            "close": 92.6,
             "high": 81.3,
-            "change_percent": 17.42,
-            "osc": -1.074
+            "change_percent": 19.48,
+            "osc": -0.972
         },
         {
             "code": "3025",
             "name": "星通",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 50.3,
+            "close": 50.6,
             "high": 48.55,
-            "change_percent": 9.47,
-            "osc": -0.212
+            "change_percent": 10.12,
+            "osc": -0.192
+        },
+        {
+            "code": "3027",
+            "name": "盛達",
+            "market": "上市",
+            "industry": "通信網路業",
+            "close": 13.3,
+            "high": 13.05,
+            "change_percent": 9.92,
+            "osc": -0.426
         },
         {
             "code": "3029",
             "name": "零壹",
             "market": "上市",
             "industry": "資訊服務業",
-            "close": 158.5,
+            "close": 161.5,
             "high": 158.0,
-            "change_percent": 9.31,
-            "osc": 3.635
+            "change_percent": 11.38,
+            "osc": 3.827
+        },
+        {
+            "code": "3035",
+            "name": "智原",
+            "market": "上市",
+            "industry": "半導體業",
+            "close": 193.0,
+            "high": 192.0,
+            "change_percent": 13.2,
+            "osc": -1.413
         },
         {
             "code": "3036",
             "name": "文曄",
             "market": "上市",
             "industry": "電子通路業",
-            "close": 194.5,
+            "close": 194.0,
             "high": 169.0,
-            "change_percent": 18.6,
-            "osc": -2.823
+            "change_percent": 18.29,
+            "osc": -2.855
         },
         {
             "code": "3048",
             "name": "益登",
             "market": "上市",
             "industry": "電子通路業",
-            "close": 40.7,
+            "close": 40.9,
             "high": 40.5,
-            "change_percent": 11.51,
-            "osc": -1.68
+            "change_percent": 12.05,
+            "osc": -1.667
         },
         {
             "code": "3051",
             "name": "力特",
             "market": "上市",
             "industry": "光電業",
-            "close": 27.7,
+            "close": 28.5,
             "high": 25.6,
-            "change_percent": 15.9,
-            "osc": 0.509
+            "change_percent": 19.25,
+            "osc": 0.56
         },
         {
             "code": "3059",
             "name": "華晶科",
             "market": "上市",
             "industry": "光電業",
-            "close": 37.8,
+            "close": 38.05,
             "high": 35.45,
-            "change_percent": 9.57,
-            "osc": -0.011
+            "change_percent": 10.29,
+            "osc": 0.005
+        },
+        {
+            "code": "3062",
+            "name": "建漢",
+            "market": "上市",
+            "industry": "通信網路業",
+            "close": 17.65,
+            "high": 17.35,
+            "change_percent": 7.29,
+            "osc": -0.269
         },
         {
             "code": "3064",
@@ -798,90 +858,100 @@
             "name": "艾訊",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 117.0,
+            "close": 117.5,
             "high": 114.0,
-            "change_percent": 19.39,
-            "osc": -2.219
+            "change_percent": 19.9,
+            "osc": -2.187
         },
         {
             "code": "3130",
             "name": "一零四",
             "market": "上市",
             "industry": "數位雲端",
-            "close": 215.5,
+            "close": 216.0,
             "high": 211.0,
-            "change_percent": 4.11,
-            "osc": 0.977
+            "change_percent": 4.35,
+            "osc": 1.009
         },
         {
             "code": "3147",
             "name": "大綜",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 390.0,
+            "close": 396.5,
             "high": 306.0,
-            "change_percent": 37.81,
-            "osc": 5.722
+            "change_percent": 40.11,
+            "osc": 6.137
         },
         {
             "code": "3158",
             "name": "嘉實",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 88.7,
+            "close": 89.5,
             "high": 84.9,
-            "change_percent": 4.97,
-            "osc": 0.698
+            "change_percent": 5.92,
+            "osc": 0.75
         },
         {
             "code": "3169",
             "name": "亞信",
             "market": "上櫃",
             "industry": "半導體業",
-            "close": 95.8,
+            "close": 96.1,
             "high": 93.5,
-            "change_percent": 5.27,
-            "osc": -1.026
+            "change_percent": 5.6,
+            "osc": -1.007
         },
         {
             "code": "3171",
             "name": "炎洲流通",
             "market": "上櫃",
             "industry": "居家生活",
-            "close": 54.8,
+            "close": 54.5,
             "high": 54.0,
-            "change_percent": 4.38,
-            "osc": -0.592
+            "change_percent": 3.81,
+            "osc": -0.611
+        },
+        {
+            "code": "3176",
+            "name": "基亞",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 30.9,
+            "high": 30.45,
+            "change_percent": 6.92,
+            "osc": -0.724
         },
         {
             "code": "3188",
             "name": "鑫龍騰",
             "market": "上櫃",
             "industry": "建材營造業",
-            "close": 22.1,
+            "close": 22.25,
             "high": 21.9,
-            "change_percent": 4.0,
-            "osc": 0.027
+            "change_percent": 4.71,
+            "osc": 0.037
         },
         {
             "code": "3213",
             "name": "茂訊",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 108.0,
+            "close": 107.0,
             "high": 105.5,
-            "change_percent": 4.85,
-            "osc": -2.549
+            "change_percent": 3.88,
+            "osc": -2.612
         },
         {
             "code": "3224",
             "name": "三顧",
             "market": "上櫃",
             "industry": "電子通路業",
-            "close": 32.35,
+            "close": 32.45,
             "high": 30.85,
-            "change_percent": 8.38,
-            "osc": 0.369
+            "change_percent": 8.71,
+            "osc": 0.375
         },
         {
             "code": "3259",
@@ -898,50 +968,40 @@
             "name": "威剛",
             "market": "上櫃",
             "industry": "半導體業",
-            "close": 309.5,
+            "close": 318.0,
             "high": 279.5,
-            "change_percent": 20.66,
-            "osc": -10.168
+            "change_percent": 23.98,
+            "osc": -9.626
         },
         {
             "code": "3288",
             "name": "點晶",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 17.5,
+            "close": 17.2,
             "high": 16.85,
-            "change_percent": 9.03,
-            "osc": -0.571
+            "change_percent": 7.17,
+            "osc": -0.591
         },
         {
             "code": "3294",
             "name": "英濟",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 24.05,
+            "close": 24.1,
             "high": 23.95,
-            "change_percent": 8.33,
-            "osc": -0.463
-        },
-        {
-            "code": "3297",
-            "name": "杭特",
-            "market": "上櫃",
-            "industry": "光電業",
-            "close": 29.0,
-            "high": 28.95,
-            "change_percent": 16.47,
-            "osc": 0.057
+            "change_percent": 8.56,
+            "osc": -0.459
         },
         {
             "code": "3322",
             "name": "建舜電",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 7.55,
+            "close": 7.7,
             "high": 7.33,
-            "change_percent": 12.35,
-            "osc": -0.231
+            "change_percent": 14.58,
+            "osc": -0.221
         },
         {
             "code": "3349",
@@ -958,10 +1018,10 @@
             "name": "融程電",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 146.0,
+            "close": 149.5,
             "high": 144.5,
-            "change_percent": 5.8,
-            "osc": -3.48
+            "change_percent": 8.33,
+            "osc": -3.256
         },
         {
             "code": "3467",
@@ -978,40 +1038,60 @@
             "name": "安勤",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 113.5,
+            "close": 112.5,
             "high": 108.5,
-            "change_percent": 10.73,
-            "osc": -2.747
+            "change_percent": 9.76,
+            "osc": -2.811
+        },
+        {
+            "code": "3491",
+            "name": "昇達科",
+            "market": "上櫃",
+            "industry": "通信網路業",
+            "close": 1640.0,
+            "high": 1630.0,
+            "change_percent": 16.31,
+            "osc": 13.861
         },
         {
             "code": "3494",
             "name": "誠研",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 7.3,
+            "close": 7.34,
             "high": 7.24,
-            "change_percent": 3.25,
-            "osc": 0.088
+            "change_percent": 3.82,
+            "osc": 0.091
+        },
+        {
+            "code": "3512",
+            "name": "皇龍",
+            "market": "上櫃",
+            "industry": "建材營造業",
+            "close": 17.3,
+            "high": 17.2,
+            "change_percent": 1.76,
+            "osc": -0.121
         },
         {
             "code": "3529",
             "name": "力旺",
             "market": "上櫃",
             "industry": "半導體業",
-            "close": 3465.0,
+            "close": 3470.0,
             "high": 3250.0,
-            "change_percent": 11.95,
-            "osc": 75.163
+            "change_percent": 12.12,
+            "osc": 75.483
         },
         {
             "code": "3533",
             "name": "嘉澤",
             "market": "上市",
             "industry": "電子零組件業",
-            "close": 1745.0,
+            "close": 1770.0,
             "high": 1620.0,
-            "change_percent": 23.76,
-            "osc": -10.248
+            "change_percent": 25.53,
+            "osc": -8.652
         },
         {
             "code": "3552",
@@ -1038,60 +1118,70 @@
             "name": "牧德",
             "market": "上市",
             "industry": "光電業",
-            "close": 585.0,
+            "close": 592.0,
             "high": 578.0,
-            "change_percent": 18.3,
-            "osc": -14.023
+            "change_percent": 19.72,
+            "osc": -13.576
         },
         {
             "code": "3564",
             "name": "其陽",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 63.5,
+            "close": 63.6,
             "high": 60.1,
-            "change_percent": 5.66,
-            "osc": 0.236
+            "change_percent": 5.82,
+            "osc": 0.242
+        },
+        {
+            "code": "3570",
+            "name": "大塚",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 186.5,
+            "high": 184.0,
+            "change_percent": 6.27,
+            "osc": 1.928
         },
         {
             "code": "3577",
             "name": "泓格",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 83.6,
+            "close": 83.4,
             "high": 79.6,
-            "change_percent": 11.76,
-            "osc": -3.558
+            "change_percent": 11.5,
+            "osc": -3.571
         },
         {
             "code": "3593",
             "name": "力銘",
             "market": "上市",
             "industry": "電子零組件業",
-            "close": 6.29,
+            "close": 6.18,
             "high": 5.97,
-            "change_percent": 12.52,
-            "osc": -0.398
+            "change_percent": 10.55,
+            "osc": -0.405
         },
         {
             "code": "3594",
             "name": "磐儀",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 50.5,
+            "close": 50.8,
             "high": 43.35,
-            "change_percent": 20.53,
-            "osc": 0.018
+            "change_percent": 21.24,
+            "osc": 0.037
         },
         {
             "code": "3596",
             "name": "智易",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 159.0,
+            "close": 157.0,
             "high": 145.0,
-            "change_percent": 12.77,
-            "osc": 0.771
+            "change_percent": 11.35,
+            "osc": 0.643
         },
         {
             "code": "3607",
@@ -1108,20 +1198,30 @@
             "name": "三一東林",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 38.2,
+            "close": 37.2,
             "high": 36.95,
-            "change_percent": 4.66,
-            "osc": 1.873
+            "change_percent": 1.92,
+            "osc": 1.809
         },
         {
             "code": "3622",
             "name": "洋華",
             "market": "上市",
             "industry": "光電業",
-            "close": 42.05,
+            "close": 42.35,
             "high": 41.35,
-            "change_percent": 3.19,
-            "osc": 0.075
+            "change_percent": 3.93,
+            "osc": 0.094
+        },
+        {
+            "code": "3625",
+            "name": "西勝",
+            "market": "上櫃",
+            "industry": "電腦及週邊設備業",
+            "close": 13.9,
+            "high": 13.8,
+            "change_percent": 2.96,
+            "osc": -0.372
         },
         {
             "code": "3646",
@@ -1134,144 +1234,174 @@
             "osc": -0.01
         },
         {
-            "code": "3652",
-            "name": "精聯",
-            "market": "上市",
-            "industry": "電腦及週邊設備業",
-            "close": 29.8,
-            "high": 29.3,
-            "change_percent": 6.62,
-            "osc": -0.557
-        },
-        {
             "code": "3653",
             "name": "健策",
             "market": "上市",
             "industry": "電子零組件業",
-            "close": 5265.0,
+            "close": 5425.0,
             "high": 5100.0,
-            "change_percent": 11.55,
-            "osc": -204.84
+            "change_percent": 14.94,
+            "osc": -194.629
         },
         {
             "code": "3661",
             "name": "世芯-KY",
             "market": "上市",
             "industry": "半導體業",
-            "close": 4510.0,
+            "close": 4585.0,
             "high": 4305.0,
-            "change_percent": 19.79,
-            "osc": 63.226
+            "change_percent": 21.78,
+            "osc": 68.013
+        },
+        {
+            "code": "3679",
+            "name": "新至陞",
+            "market": "上市",
+            "industry": "電子零組件業",
+            "close": 102.0,
+            "high": 101.5,
+            "change_percent": 3.55,
+            "osc": -0.41
         },
         {
             "code": "3685",
             "name": "元創精密",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 37.8,
+            "close": 38.4,
             "high": 35.75,
-            "change_percent": 7.39,
-            "osc": 0.164
+            "change_percent": 9.09,
+            "osc": 0.203
         },
         {
             "code": "3702",
             "name": "大聯大",
             "market": "上市",
             "industry": "電子通路業",
-            "close": 85.1,
+            "close": 85.2,
             "high": 82.0,
-            "change_percent": 6.64,
-            "osc": -4.034
+            "change_percent": 6.77,
+            "osc": -4.027
         },
         {
             "code": "3704",
             "name": "合勤控",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 46.5,
+            "close": 46.25,
             "high": 43.0,
-            "change_percent": 15.67,
-            "osc": 0.336
+            "change_percent": 15.05,
+            "osc": 0.32
         },
         {
             "code": "3706",
             "name": "神達",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 64.1,
+            "close": 65.3,
             "high": 64.0,
-            "change_percent": 7.73,
-            "osc": -2.025
+            "change_percent": 9.75,
+            "osc": -1.948
         },
         {
             "code": "3708",
             "name": "上緯投控",
             "market": "上市",
             "industry": "綠能環保",
-            "close": 91.8,
+            "close": 92.4,
             "high": 91.0,
-            "change_percent": 7.75,
-            "osc": -0.03
+            "change_percent": 8.45,
+            "osc": 0.008
         },
         {
             "code": "4105",
             "name": "東洋",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 88.4,
+            "close": 88.7,
             "high": 85.4,
-            "change_percent": 4.62,
-            "osc": 0.72
+            "change_percent": 4.97,
+            "osc": 0.739
+        },
+        {
+            "code": "4120",
+            "name": "友華",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 41.85,
+            "high": 41.55,
+            "change_percent": 0.97,
+            "osc": -0.414
         },
         {
             "code": "4123",
             "name": "晟德",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 25.55,
+            "close": 25.6,
             "high": 25.5,
-            "change_percent": 3.44,
-            "osc": -0.382
+            "change_percent": 3.64,
+            "osc": -0.378
         },
         {
             "code": "4128",
             "name": "中天",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 13.4,
+            "close": 13.6,
             "high": 12.55,
-            "change_percent": 9.39,
-            "osc": -0.09
+            "change_percent": 11.02,
+            "osc": -0.078
         },
         {
             "code": "4155",
             "name": "訊映",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 18.45,
+            "close": 18.8,
             "high": 17.7,
-            "change_percent": 6.03,
-            "osc": 0.115
+            "change_percent": 8.05,
+            "osc": 0.137
         },
         {
             "code": "4162",
             "name": "智擎",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 54.3,
+            "close": 54.7,
             "high": 53.2,
-            "change_percent": 5.03,
-            "osc": -0.241
+            "change_percent": 5.8,
+            "osc": -0.215
+        },
+        {
+            "code": "4164",
+            "name": "承業醫",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 23.35,
+            "high": 23.3,
+            "change_percent": 5.9,
+            "osc": -0.126
         },
         {
             "code": "4174",
             "name": "浩鼎",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 119.0,
+            "close": 114.5,
             "high": 109.5,
-            "change_percent": 12.26,
-            "osc": 7.89
+            "change_percent": 8.02,
+            "osc": 7.603
+        },
+        {
+            "code": "4190",
+            "name": "佐登-KY",
+            "market": "上市",
+            "industry": "生技醫療業",
+            "close": 22.3,
+            "high": 22.2,
+            "change_percent": 4.21,
+            "osc": -0.114
         },
         {
             "code": "4198",
@@ -1284,14 +1414,14 @@
             "osc": 2.6
         },
         {
-            "code": "4205",
-            "name": "中華食",
+            "code": "4304",
+            "name": "勝昱",
             "market": "上櫃",
-            "industry": "食品工業",
-            "close": 65.7,
-            "high": 64.3,
-            "change_percent": 2.66,
-            "osc": 0.069
+            "industry": "塑膠工業",
+            "close": 14.1,
+            "high": 13.0,
+            "change_percent": 12.8,
+            "osc": -0.199
         },
         {
             "code": "4402",
@@ -1304,34 +1434,24 @@
             "osc": -0.131
         },
         {
-            "code": "4416",
-            "name": "三圓",
-            "market": "上櫃",
-            "industry": "建材營造業",
-            "close": 8.32,
-            "high": 8.3,
-            "change_percent": 3.61,
-            "osc": 0.048
-        },
-        {
             "code": "4417",
             "name": "金洲",
             "market": "上櫃",
             "industry": "紡織纖維",
-            "close": 46.0,
+            "close": 45.85,
             "high": 45.5,
-            "change_percent": 2.68,
-            "osc": -0.203
+            "change_percent": 2.34,
+            "osc": -0.213
         },
         {
             "code": "4419",
             "name": "皇家美食",
             "market": "上櫃",
             "industry": "觀光餐旅",
-            "close": 48.9,
+            "close": 48.1,
             "high": 47.1,
-            "change_percent": 4.94,
-            "osc": 0.063
+            "change_percent": 3.22,
+            "osc": 0.012
         },
         {
             "code": "4430",
@@ -1348,50 +1468,40 @@
             "name": "冠星-KY",
             "market": "上市",
             "industry": "紡織纖維",
-            "close": 94.8,
+            "close": 95.0,
             "high": 93.0,
-            "change_percent": 3.04,
-            "osc": -0.467
+            "change_percent": 3.26,
+            "osc": -0.455
         },
         {
             "code": "4502",
             "name": "健信",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 16.15,
+            "close": 16.2,
             "high": 16.1,
-            "change_percent": 1.57,
-            "osc": 0.047
-        },
-        {
-            "code": "4503",
-            "name": "金雨",
-            "market": "上櫃",
-            "industry": "電機機械",
-            "close": 19.9,
-            "high": 19.8,
-            "change_percent": 5.85,
-            "osc": 0.208
+            "change_percent": 1.89,
+            "osc": 0.05
         },
         {
             "code": "4510",
             "name": "高鋒",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 41.55,
+            "close": 42.35,
             "high": 36.15,
-            "change_percent": 24.96,
-            "osc": -0.284
+            "change_percent": 27.37,
+            "osc": -0.233
         },
         {
             "code": "4513",
             "name": "福裕",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 14.55,
+            "close": 14.5,
             "high": 14.0,
-            "change_percent": 9.81,
-            "osc": -0.149
+            "change_percent": 9.43,
+            "osc": -0.152
         },
         {
             "code": "4534",
@@ -1408,30 +1518,40 @@
             "name": "拓凱",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 138.5,
+            "close": 137.5,
             "high": 134.5,
-            "change_percent": 6.13,
-            "osc": -2.432
+            "change_percent": 5.36,
+            "osc": -2.496
         },
         {
             "code": "4540",
             "name": "全球傳動",
             "market": "上市",
             "industry": "電機機械",
-            "close": 63.0,
+            "close": 63.1,
             "high": 58.4,
-            "change_percent": 20.69,
-            "osc": -0.069
+            "change_percent": 20.88,
+            "osc": -0.063
+        },
+        {
+            "code": "4541",
+            "name": "晟田",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 53.9,
+            "high": 53.7,
+            "change_percent": 9.22,
+            "osc": -1.429
         },
         {
             "code": "4549",
             "name": "桓達",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 81.4,
+            "close": 82.2,
             "high": 79.6,
-            "change_percent": 6.27,
-            "osc": -1.336
+            "change_percent": 7.31,
+            "osc": -1.285
         },
         {
             "code": "4561",
@@ -1488,20 +1608,20 @@
             "name": "達航科技",
             "market": "上櫃",
             "industry": "其他電子業",
-            "close": 105.5,
+            "close": 106.0,
             "high": 104.0,
-            "change_percent": 12.71,
-            "osc": -0.292
+            "change_percent": 13.25,
+            "osc": -0.26
         },
         {
             "code": "4580",
             "name": "捷流閥業",
             "market": "上櫃",
             "industry": "電機機械",
-            "close": 78.0,
+            "close": 78.5,
             "high": 77.1,
-            "change_percent": 3.59,
-            "osc": -0.434
+            "change_percent": 4.25,
+            "osc": -0.402
         },
         {
             "code": "4585",
@@ -1518,30 +1638,20 @@
             "name": "玖鼎電力",
             "market": "上市",
             "industry": "其他電子業",
-            "close": 51.7,
+            "close": 51.6,
             "high": 49.8,
-            "change_percent": 10.94,
-            "osc": -0.253
-        },
-        {
-            "code": "4711",
-            "name": "永純",
-            "market": "上櫃",
-            "industry": "化學工業",
-            "close": 14.9,
-            "high": 14.85,
-            "change_percent": 2.41,
-            "osc": -0.212
+            "change_percent": 10.73,
+            "osc": -0.26
         },
         {
             "code": "4743",
             "name": "合一",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 46.5,
+            "close": 46.35,
             "high": 42.95,
-            "change_percent": 13.69,
-            "osc": 0.065
+            "change_percent": 13.33,
+            "osc": 0.056
         },
         {
             "code": "4744",
@@ -1558,30 +1668,40 @@
             "name": "強生",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 14.45,
+            "close": 14.55,
             "high": 14.2,
-            "change_percent": 6.64,
-            "osc": -0.866
+            "change_percent": 7.38,
+            "osc": -0.859
         },
         {
             "code": "4924",
             "name": "欣厚-KY",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 16.2,
+            "close": 15.85,
             "high": 15.2,
-            "change_percent": 6.58,
-            "osc": -0.203
+            "change_percent": 4.28,
+            "osc": -0.226
+        },
+        {
+            "code": "4950",
+            "name": "金耘國際",
+            "market": "上櫃",
+            "industry": "鋼鐵工業",
+            "close": 15.45,
+            "high": 15.2,
+            "change_percent": 1.64,
+            "osc": -0.065
         },
         {
             "code": "4968",
             "name": "立積",
             "market": "上市",
             "industry": "半導體業",
-            "close": 72.5,
+            "close": 73.8,
             "high": 71.8,
-            "change_percent": 7.41,
-            "osc": -1.213
+            "change_percent": 9.33,
+            "osc": -1.13
         },
         {
             "code": "4995",
@@ -1604,14 +1724,24 @@
             "osc": -0.282
         },
         {
+            "code": "5203",
+            "name": "訊連",
+            "market": "上市",
+            "industry": "資訊服務業",
+            "close": 66.5,
+            "high": 66.0,
+            "change_percent": 16.26,
+            "osc": 1.232
+        },
+        {
             "code": "5212",
             "name": "凌網",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 57.0,
+            "close": 58.2,
             "high": 54.9,
-            "change_percent": 22.58,
-            "osc": 0.654
+            "change_percent": 25.16,
+            "osc": 0.731
         },
         {
             "code": "5258",
@@ -1628,150 +1758,190 @@
             "name": "智崴",
             "market": "上櫃",
             "industry": "文化創意業",
-            "close": 89.6,
+            "close": 90.2,
             "high": 88.0,
-            "change_percent": 5.29,
-            "osc": -0.05
+            "change_percent": 5.99,
+            "osc": -0.012
         },
         {
             "code": "5269",
             "name": "祥碩",
             "market": "上市",
             "industry": "半導體業",
-            "close": 1220.0,
+            "close": 1210.0,
             "high": 1175.0,
-            "change_percent": 19.02,
-            "osc": -31.645
+            "change_percent": 18.05,
+            "osc": -32.283
+        },
+        {
+            "code": "5283",
+            "name": "禾聯碩",
+            "market": "上市",
+            "industry": "電器電纜",
+            "close": 52.7,
+            "high": 52.3,
+            "change_percent": 2.93,
+            "osc": 0.033
         },
         {
             "code": "5288",
             "name": "豐祥-KY",
             "market": "上市",
             "industry": "電機機械",
-            "close": 169.0,
+            "close": 171.0,
             "high": 168.5,
-            "change_percent": 3.68,
-            "osc": -3.225
+            "change_percent": 4.91,
+            "osc": -3.097
         },
         {
             "code": "5306",
             "name": "桂盟",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 83.9,
+            "close": 84.1,
             "high": 83.5,
-            "change_percent": 2.44,
-            "osc": -0.663
-        },
-        {
-            "code": "5314",
-            "name": "世紀*",
-            "market": "上櫃",
-            "industry": "其他業",
-            "close": 20.7,
-            "high": 20.5,
-            "change_percent": 6.7,
-            "osc": -0.998
+            "change_percent": 2.69,
+            "osc": -0.651
         },
         {
             "code": "5321",
             "name": "美而快",
             "market": "上櫃",
             "industry": "數位雲端",
-            "close": 48.15,
+            "close": 49.0,
             "high": 46.6,
-            "change_percent": 5.13,
-            "osc": -3.343
+            "change_percent": 6.99,
+            "osc": -3.289
         },
         {
             "code": "5388",
             "name": "中磊",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 77.3,
+            "close": 77.1,
             "high": 72.1,
-            "change_percent": 11.71,
-            "osc": 0.429
+            "change_percent": 11.42,
+            "osc": 0.417
         },
         {
             "code": "5392",
             "name": "能率",
             "market": "上櫃",
             "industry": "光電業",
-            "close": 36.35,
+            "close": 36.75,
             "high": 33.15,
-            "change_percent": 18.79,
-            "osc": -0.413
+            "change_percent": 20.1,
+            "osc": -0.388
         },
         {
             "code": "5403",
             "name": "中菲",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 98.5,
+            "close": 101.0,
             "high": 91.8,
-            "change_percent": 12.96,
-            "osc": 0.872
+            "change_percent": 15.83,
+            "osc": 1.032
         },
         {
             "code": "5432",
             "name": "新門",
             "market": "上櫃",
             "industry": "綠能環保",
-            "close": 140.0,
+            "close": 140.5,
             "high": 136.0,
-            "change_percent": 10.24,
-            "osc": -4.63
+            "change_percent": 10.63,
+            "osc": -4.598
+        },
+        {
+            "code": "5471",
+            "name": "松翰",
+            "market": "上市",
+            "industry": "半導體業",
+            "close": 40.2,
+            "high": 39.95,
+            "change_percent": 8.94,
+            "osc": -1.619
         },
         {
             "code": "5474",
             "name": "聰泰",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 143.5,
+            "close": 146.0,
             "high": 138.5,
-            "change_percent": 9.96,
-            "osc": -0.829
+            "change_percent": 11.88,
+            "osc": -0.669
+        },
+        {
+            "code": "5481",
+            "name": "新華",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 19.9,
+            "high": 19.1,
+            "change_percent": 6.7,
+            "osc": -0.128
+        },
+        {
+            "code": "5487",
+            "name": "通泰",
+            "market": "上櫃",
+            "industry": "半導體業",
+            "close": 28.65,
+            "high": 28.5,
+            "change_percent": 3.06,
+            "osc": -0.167
+        },
+        {
+            "code": "5489",
+            "name": "彩富",
+            "market": "上櫃",
+            "industry": "其他電子業",
+            "close": 41.9,
+            "high": 41.7,
+            "change_percent": 4.75,
+            "osc": 0.038
         },
         {
             "code": "5490",
             "name": "同亨",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 49.1,
+            "close": 50.5,
             "high": 42.75,
-            "change_percent": 16.63,
-            "osc": 2.238
+            "change_percent": 19.95,
+            "osc": 2.328
         },
         {
             "code": "5493",
             "name": "三聯",
             "market": "上櫃",
             "industry": "其他電子業",
-            "close": 78.5,
+            "close": 78.3,
             "high": 78.2,
-            "change_percent": 3.02,
-            "osc": -0.782
+            "change_percent": 2.76,
+            "osc": -0.795
         },
         {
             "code": "5508",
             "name": "永信建",
             "market": "上櫃",
             "industry": "建材營造業",
-            "close": 48.85,
+            "close": 49.0,
             "high": 48.8,
-            "change_percent": 3.28,
-            "osc": -0.177
+            "change_percent": 3.59,
+            "osc": -0.168
         },
         {
             "code": "5511",
             "name": "德昌",
             "market": "上櫃",
             "industry": "建材營造業",
-            "close": 73.8,
+            "close": 73.9,
             "high": 70.8,
-            "change_percent": 5.73,
-            "osc": -0.196
+            "change_percent": 5.87,
+            "osc": -0.19
         },
         {
             "code": "6103",
@@ -1788,30 +1958,40 @@
             "name": "新普",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 300.0,
+            "close": 304.0,
             "high": 286.0,
-            "change_percent": 8.7,
-            "osc": -9.249
+            "change_percent": 10.14,
+            "osc": -8.994
         },
         {
             "code": "6125",
             "name": "廣運",
             "market": "上櫃",
             "industry": "光電業",
-            "close": 37.55,
+            "close": 37.9,
             "high": 36.7,
-            "change_percent": 9.48,
-            "osc": -0.721
+            "change_percent": 10.5,
+            "osc": -0.699
         },
         {
             "code": "6142",
             "name": "友勁",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 8.71,
+            "close": 8.7,
             "high": 7.48,
-            "change_percent": 25.69,
-            "osc": -0.134
+            "change_percent": 25.54,
+            "osc": -0.135
+        },
+        {
+            "code": "6160",
+            "name": "欣技",
+            "market": "上櫃",
+            "industry": "電腦及週邊設備業",
+            "close": 10.35,
+            "high": 10.3,
+            "change_percent": 2.99,
+            "osc": -0.287
         },
         {
             "code": "6166",
@@ -1828,60 +2008,70 @@
             "name": "久正",
             "market": "上櫃",
             "industry": "光電業",
-            "close": 9.59,
+            "close": 9.58,
             "high": 9.27,
-            "change_percent": 7.75,
-            "osc": -0.041
+            "change_percent": 7.64,
+            "osc": -0.042
+        },
+        {
+            "code": "6170",
+            "name": "統振",
+            "market": "上櫃",
+            "industry": "通信網路業",
+            "close": 50.0,
+            "high": 49.6,
+            "change_percent": 2.15,
+            "osc": 0.102
         },
         {
             "code": "6183",
             "name": "關貿",
             "market": "上市",
             "industry": "資訊服務業",
-            "close": 105.5,
+            "close": 105.0,
             "high": 99.7,
-            "change_percent": 5.82,
-            "osc": 1.335
+            "change_percent": 5.32,
+            "osc": 1.303
         },
         {
             "code": "6184",
             "name": "大豐電",
             "market": "上市",
             "industry": "其他業",
-            "close": 38.4,
+            "close": 38.95,
             "high": 37.7,
-            "change_percent": 2.95,
-            "osc": 0.068
+            "change_percent": 4.42,
+            "osc": 0.103
         },
         {
             "code": "6203",
             "name": "海韻電",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 41.8,
+            "close": 43.0,
             "high": 40.85,
-            "change_percent": 7.18,
-            "osc": -1.56
+            "change_percent": 10.26,
+            "osc": -1.484
         },
         {
             "code": "6204",
             "name": "艾華",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 72.3,
+            "close": 72.5,
             "high": 69.8,
-            "change_percent": 9.71,
-            "osc": -4.259
+            "change_percent": 10.02,
+            "osc": -4.246
         },
         {
             "code": "6205",
             "name": "詮欣",
             "market": "上市",
             "industry": "電子零組件業",
-            "close": 61.3,
+            "close": 61.4,
             "high": 56.6,
-            "change_percent": 24.72,
-            "osc": -0.99
+            "change_percent": 24.92,
+            "osc": -0.983
         },
         {
             "code": "6206",
@@ -1918,10 +2108,10 @@
             "name": "晉泰",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 46.9,
+            "close": 46.5,
             "high": 41.45,
-            "change_percent": 13.15,
-            "osc": 1.336
+            "change_percent": 12.18,
+            "osc": 1.31
         },
         {
             "code": "6222",
@@ -1938,40 +2128,50 @@
             "name": "系微",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 251.0,
+            "close": 250.0,
             "high": 193.5,
-            "change_percent": 49.85,
-            "osc": 0.298
+            "change_percent": 49.25,
+            "osc": 0.234
+        },
+        {
+            "code": "6235",
+            "name": "華孚",
+            "market": "上市",
+            "industry": "電腦及週邊設備業",
+            "close": 28.1,
+            "high": 27.8,
+            "change_percent": 11.07,
+            "osc": -0.466
         },
         {
             "code": "6241",
             "name": "易通展",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 26.35,
+            "close": 27.5,
             "high": 17.4,
-            "change_percent": 51.44,
-            "osc": 0.577
+            "change_percent": 58.05,
+            "osc": 0.65
         },
         {
             "code": "6243",
             "name": "迅杰",
             "market": "上市",
             "industry": "半導體業",
-            "close": 29.25,
+            "close": 29.4,
             "high": 28.05,
-            "change_percent": 11.64,
-            "osc": -1.285
+            "change_percent": 12.21,
+            "osc": -1.275
         },
         {
             "code": "6245",
             "name": "立端",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 138.0,
+            "close": 140.0,
             "high": 123.5,
-            "change_percent": 23.77,
-            "osc": 4.026
+            "change_percent": 25.56,
+            "osc": 4.154
         },
         {
             "code": "6248",
@@ -1988,50 +2188,60 @@
             "name": "普萊德",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 179.0,
+            "close": 180.5,
             "high": 174.0,
-            "change_percent": 11.53,
-            "osc": -0.024
+            "change_percent": 12.46,
+            "osc": 0.071
         },
         {
             "code": "6270",
             "name": "倍微",
             "market": "上櫃",
             "industry": "電子通路業",
-            "close": 23.95,
+            "close": 23.45,
             "high": 22.95,
-            "change_percent": 11.14,
-            "osc": -0.692
+            "change_percent": 8.82,
+            "osc": -0.724
         },
         {
             "code": "6277",
             "name": "宏正",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 81.1,
+            "close": 80.8,
             "high": 72.0,
-            "change_percent": 19.44,
-            "osc": -1.328
+            "change_percent": 19.0,
+            "osc": -1.347
         },
         {
             "code": "6285",
             "name": "啟碁",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 247.5,
+            "close": 252.0,
             "high": 215.0,
-            "change_percent": 25.0,
-            "osc": -1.499
+            "change_percent": 27.27,
+            "osc": -1.212
+        },
+        {
+            "code": "6411",
+            "name": "晶焱",
+            "market": "上櫃",
+            "industry": "半導體業",
+            "close": 59.1,
+            "high": 58.0,
+            "change_percent": 8.04,
+            "osc": -1.741
         },
         {
             "code": "6414",
             "name": "樺漢",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 340.5,
+            "close": 341.5,
             "high": 326.0,
-            "change_percent": 14.65,
-            "osc": -9.225
+            "change_percent": 14.98,
+            "osc": -9.162
         },
         {
             "code": "6415",
@@ -2048,30 +2258,30 @@
             "name": "瑞祺電通",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 155.5,
+            "close": 159.5,
             "high": 141.0,
-            "change_percent": 28.51,
-            "osc": 2.369
+            "change_percent": 31.82,
+            "osc": 2.624
         },
         {
             "code": "6418",
             "name": "詠昇",
             "market": "上櫃",
             "industry": "電子零組件業",
-            "close": 41.2,
+            "close": 41.7,
             "high": 40.7,
-            "change_percent": 11.96,
-            "osc": 0.217
+            "change_percent": 13.32,
+            "osc": 0.249
         },
         {
             "code": "6423",
             "name": "億而得",
             "market": "上櫃",
             "industry": "半導體業",
-            "close": 103.0,
+            "close": 106.5,
             "high": 93.5,
-            "change_percent": 11.96,
-            "osc": 1.696
+            "change_percent": 15.76,
+            "osc": 1.919
         },
         {
             "code": "6472",
@@ -2088,40 +2298,40 @@
             "name": "生華科",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 30.05,
+            "close": 29.55,
             "high": 28.7,
-            "change_percent": 11.3,
-            "osc": 0.017
+            "change_percent": 9.44,
+            "osc": -0.015
         },
         {
             "code": "6506",
             "name": "雙邦",
             "market": "上櫃",
             "industry": "紡織纖維",
-            "close": 18.3,
+            "close": 18.25,
             "high": 18.2,
-            "change_percent": 1.95,
-            "osc": -0.108
+            "change_percent": 1.67,
+            "osc": -0.111
         },
         {
             "code": "6535",
             "name": "順藥",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 75.1,
+            "close": 75.9,
             "high": 73.6,
-            "change_percent": 7.75,
-            "osc": 2.448
+            "change_percent": 8.9,
+            "osc": 2.499
         },
         {
             "code": "6550",
             "name": "北極星藥業-KY",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 17.7,
+            "close": 17.75,
             "high": 14.6,
-            "change_percent": 21.23,
-            "osc": 0.971
+            "change_percent": 21.58,
+            "osc": 0.974
         },
         {
             "code": "6556",
@@ -2134,74 +2344,84 @@
             "osc": 0.532
         },
         {
-            "code": "6558",
-            "name": "興能高",
-            "market": "上市",
-            "industry": "其他電子業",
-            "close": 17.65,
-            "high": 17.6,
-            "change_percent": 11.01,
-            "osc": -0.333
-        },
-        {
             "code": "6561",
             "name": "是方",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 374.0,
+            "close": 373.5,
             "high": 342.5,
-            "change_percent": 12.48,
-            "osc": 5.567
+            "change_percent": 12.33,
+            "osc": 5.535
         },
         {
             "code": "6570",
             "name": "維田",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 45.8,
+            "close": 45.85,
             "high": 45.2,
-            "change_percent": 4.09,
-            "osc": -0.417
+            "change_percent": 4.2,
+            "osc": -0.414
+        },
+        {
+            "code": "6577",
+            "name": "勁豐",
+            "market": "上櫃",
+            "industry": "電腦及週邊設備業",
+            "close": 77.3,
+            "high": 76.6,
+            "change_percent": 1.98,
+            "osc": -0.367
         },
         {
             "code": "6579",
             "name": "研揚",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 159.0,
+            "close": 158.5,
             "high": 151.0,
-            "change_percent": 13.57,
-            "osc": -0.15
+            "change_percent": 13.21,
+            "osc": -0.181
+        },
+        {
+            "code": "6585",
+            "name": "鼎基",
+            "market": "上市",
+            "industry": "其他業",
+            "close": 96.5,
+            "high": 95.7,
+            "change_percent": 5.46,
+            "osc": -0.999
         },
         {
             "code": "6590",
             "name": "普鴻",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 190.5,
+            "close": 204.0,
             "high": 169.5,
-            "change_percent": 12.39,
-            "osc": 11.845
+            "change_percent": 20.35,
+            "osc": 12.707
         },
         {
             "code": "6598",
             "name": "ABC-KY",
             "market": "上市",
             "industry": "生技醫療業",
-            "close": 23.9,
+            "close": 23.6,
             "high": 22.85,
-            "change_percent": 9.13,
-            "osc": -0.739
+            "change_percent": 7.76,
+            "osc": -0.758
         },
         {
             "code": "6614",
             "name": "資拓宏宇",
             "market": "上市",
             "industry": "數位雲端",
-            "close": 79.6,
+            "close": 78.1,
             "high": 65.9,
-            "change_percent": 42.4,
-            "osc": 4.451
+            "change_percent": 39.71,
+            "osc": 4.355
         },
         {
             "code": "6620",
@@ -2218,50 +2438,50 @@
             "name": "天正國際",
             "market": "上櫃",
             "industry": "其他電子業",
-            "close": 147.0,
+            "close": 149.0,
             "high": 145.5,
-            "change_percent": 12.64,
-            "osc": -9.631
+            "change_percent": 14.18,
+            "osc": -9.504
         },
         {
             "code": "6669",
             "name": "緯穎",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 1590.0,
+            "close": 1600.0,
             "high": 1540.0,
-            "change_percent": 13.57,
-            "osc": -74.826
+            "change_percent": 14.29,
+            "osc": -74.188
         },
         {
             "code": "6670",
             "name": "復盛應用",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 289.5,
+            "close": 292.0,
             "high": 284.0,
-            "change_percent": 4.14,
-            "osc": 1.816
+            "change_percent": 5.04,
+            "osc": 1.976
         },
         {
             "code": "6690",
             "name": "安碁資訊",
             "market": "上櫃",
             "industry": "數位雲端",
-            "close": 327.5,
+            "close": 333.0,
             "high": 326.0,
-            "change_percent": 9.9,
-            "osc": 15.011
+            "change_percent": 11.74,
+            "osc": 15.362
         },
         {
             "code": "6712",
             "name": "長聖",
             "market": "上櫃",
             "industry": "生技醫療業",
-            "close": 144.5,
+            "close": 145.5,
             "high": 140.5,
-            "change_percent": 5.86,
-            "osc": -1.974
+            "change_percent": 6.59,
+            "osc": -1.91
         },
         {
             "code": "6721",
@@ -2274,54 +2494,54 @@
             "osc": 0.054
         },
         {
-            "code": "6741",
-            "name": "91APP*-KY",
+            "code": "6730",
+            "name": "常廣",
             "market": "上櫃",
-            "industry": "數位雲端",
-            "close": 42.0,
-            "high": 41.65,
-            "change_percent": 6.73,
-            "osc": -0.782
+            "industry": "生技醫療業",
+            "close": 31.45,
+            "high": 30.3,
+            "change_percent": 3.97,
+            "osc": 0.075
+        },
+        {
+            "code": "6732",
+            "name": "昇佳電子",
+            "market": "上櫃",
+            "industry": "半導體業",
+            "close": 117.5,
+            "high": 115.5,
+            "change_percent": 10.85,
+            "osc": -2.867
         },
         {
             "code": "6752",
             "name": "叡揚",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 120.5,
+            "close": 122.0,
             "high": 118.0,
-            "change_percent": 4.78,
-            "osc": 3.156
-        },
-        {
-            "code": "6753",
-            "name": "龍德造船",
-            "market": "上市",
-            "industry": "航運業",
-            "close": 118.0,
-            "high": 117.0,
-            "change_percent": 9.26,
-            "osc": -1.318
+            "change_percent": 6.09,
+            "osc": 3.252
         },
         {
             "code": "6757",
             "name": "台灣虎航",
             "market": "上市",
             "industry": "航運業",
-            "close": 53.4,
+            "close": 53.3,
             "high": 51.8,
-            "change_percent": 5.53,
-            "osc": 0.028
+            "change_percent": 5.34,
+            "osc": 0.022
         },
         {
             "code": "6763",
             "name": "綠界科技*",
             "market": "上櫃",
             "industry": "數位雲端",
-            "close": 32.95,
+            "close": 32.9,
             "high": 32.5,
-            "change_percent": 7.33,
-            "osc": -0.547
+            "change_percent": 7.17,
+            "osc": -0.55
         },
         {
             "code": "6767",
@@ -2344,24 +2564,64 @@
             "osc": 0.753
         },
         {
+            "code": "6804",
+            "name": "明係",
+            "market": "上櫃",
+            "industry": "運動休閒",
+            "close": 14.75,
+            "high": 14.6,
+            "change_percent": 5.73,
+            "osc": -0.311
+        },
+        {
+            "code": "6855",
+            "name": "數泓科",
+            "market": "上櫃",
+            "industry": "其他電子業",
+            "close": 102.0,
+            "high": 100.5,
+            "change_percent": 2.1,
+            "osc": -1.134
+        },
+        {
+            "code": "6865",
+            "name": "偉康科技",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 49.75,
+            "high": 47.5,
+            "change_percent": 6.99,
+            "osc": 2.549
+        },
+        {
             "code": "6869",
             "name": "雲豹能源",
             "market": "上市",
             "industry": "綠能環保",
-            "close": 54.6,
+            "close": 54.4,
             "high": 53.0,
-            "change_percent": 6.85,
-            "osc": -0.337
+            "change_percent": 6.46,
+            "osc": -0.35
         },
         {
             "code": "6874",
             "name": "倍力",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 84.9,
+            "close": 85.5,
             "high": 80.9,
-            "change_percent": 19.58,
-            "osc": 0.871
+            "change_percent": 20.42,
+            "osc": 0.91
+        },
+        {
+            "code": "6875",
+            "name": "國邑*",
+            "market": "上櫃",
+            "industry": "生技醫療業",
+            "close": 28.65,
+            "high": 28.45,
+            "change_percent": 2.14,
+            "osc": 0.316
         },
         {
             "code": "6881",
@@ -2388,40 +2648,40 @@
             "name": "德鴻",
             "market": "上櫃",
             "industry": "數位雲端",
-            "close": 27.45,
+            "close": 27.15,
             "high": 25.5,
-            "change_percent": 25.92,
-            "osc": 0.364
+            "change_percent": 24.54,
+            "osc": 0.345
         },
         {
             "code": "6922",
             "name": "宸曜",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 245.0,
+            "close": 247.0,
             "high": 227.5,
-            "change_percent": 13.69,
-            "osc": 3.575
+            "change_percent": 14.62,
+            "osc": 3.703
         },
         {
             "code": "6923",
             "name": "中台",
             "market": "上市",
             "industry": "綠能環保",
-            "close": 62.7,
+            "close": 62.6,
             "high": 61.8,
-            "change_percent": 7.73,
-            "osc": -0.808
+            "change_percent": 7.56,
+            "osc": -0.814
         },
         {
             "code": "7547",
             "name": "碩網",
             "market": "上櫃",
             "industry": "數位雲端",
-            "close": 58.3,
+            "close": 56.4,
             "high": 54.0,
-            "change_percent": 21.46,
-            "osc": 0.312
+            "change_percent": 17.5,
+            "osc": 0.191
         },
         {
             "code": "7713",
@@ -2438,20 +2698,20 @@
             "name": "創泓科技",
             "market": "上櫃",
             "industry": "數位雲端",
-            "close": 210.0,
+            "close": 214.0,
             "high": 209.0,
-            "change_percent": 9.38,
-            "osc": 3.248
+            "change_percent": 11.46,
+            "osc": 3.503
         },
         {
             "code": "7717",
             "name": "萊德光電-KY",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 750.0,
+            "close": 765.0,
             "high": 726.0,
-            "change_percent": 9.97,
-            "osc": 30.142
+            "change_percent": 12.17,
+            "osc": 31.099
         },
         {
             "code": "7718",
@@ -2468,110 +2728,130 @@
             "name": "新代",
             "market": "上市",
             "industry": "電機機械",
-            "close": 1590.0,
+            "close": 1630.0,
             "high": 1300.0,
-            "change_percent": 27.71,
-            "osc": -71.023
+            "change_percent": 30.92,
+            "osc": -68.47
         },
         {
             "code": "7765",
             "name": "中華資安",
             "market": "上市",
             "industry": "數位雲端",
-            "close": 504.0,
+            "close": 516.0,
             "high": 460.0,
-            "change_percent": 21.15,
-            "osc": 27.343
+            "change_percent": 24.04,
+            "osc": 28.109
         },
         {
             "code": "7767",
             "name": "仁大資訊",
             "market": "上櫃",
             "industry": "資訊服務業",
-            "close": 93.6,
+            "close": 92.9,
             "high": 77.1,
-            "change_percent": 36.44,
-            "osc": 4.313
+            "change_percent": 35.42,
+            "osc": 4.269
         },
         {
             "code": "7777",
             "name": "能率亞洲",
             "market": "上櫃",
             "industry": "其他業",
-            "close": 30.35,
+            "close": 30.75,
             "high": 26.85,
-            "change_percent": 23.37,
-            "osc": -1.086
+            "change_percent": 25.0,
+            "osc": -1.061
         },
         {
             "code": "7786",
             "name": "東方風能",
             "market": "上市",
             "industry": "綠能環保",
-            "close": 98.5,
+            "close": 98.0,
             "high": 92.4,
-            "change_percent": 14.53,
-            "osc": -1.229
+            "change_percent": 13.95,
+            "osc": -1.261
         },
         {
             "code": "7791",
             "name": "皇家可口",
             "market": "上市",
             "industry": "食品工業",
-            "close": 44.0,
+            "close": 45.0,
             "high": 43.0,
-            "change_percent": 6.41,
-            "osc": -0.526
+            "change_percent": 8.83,
+            "osc": -0.462
+        },
+        {
+            "code": "7792",
+            "name": "安葆",
+            "market": "上櫃",
+            "industry": "其他電子業",
+            "close": 226.5,
+            "high": 225.5,
+            "change_percent": 10.49,
+            "osc": -15.314
         },
         {
             "code": "8011",
             "name": "台通",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 13.95,
+            "close": 14.2,
             "high": 13.75,
-            "change_percent": 6.08,
-            "osc": -0.077
+            "change_percent": 7.98,
+            "osc": -0.061
         },
         {
             "code": "8033",
             "name": "雷虎",
             "market": "上市",
             "industry": "其他業",
-            "close": 128.0,
+            "close": 128.5,
             "high": 123.0,
-            "change_percent": 17.43,
-            "osc": -6.202
+            "change_percent": 17.89,
+            "osc": -6.17
+        },
+        {
+            "code": "8044",
+            "name": "網家",
+            "market": "上櫃",
+            "industry": "數位雲端",
+            "close": 21.1,
+            "high": 20.6,
+            "change_percent": 8.21,
+            "osc": -0.293
         },
         {
             "code": "8045",
             "name": "達運光電",
             "market": "上市",
             "industry": "通信網路業",
-            "close": 41.65,
+            "close": 41.75,
             "high": 39.8,
-            "change_percent": 14.42,
-            "osc": -0.496
+            "change_percent": 14.7,
+            "osc": -0.49
         },
         {
             "code": "8048",
             "name": "德勝",
             "market": "上櫃",
             "industry": "通信網路業",
-            "close": 47.75,
+            "close": 47.1,
             "high": 46.75,
-            "change_percent": 4.71,
-            "osc": -0.174
+            "change_percent": 3.29,
+            "osc": -0.215
         },
         {
             "code": "8050",
             "name": "廣積",
             "market": "上櫃",
             "industry": "電腦及週邊設備業",
-            "close": 64.3,
+            "close": 64.9,
             "high": 57.5,
-            "change_percent": 24.37,
-            "osc": -0.484
+            "change_percent": 25.53,
+            "osc": -0.445
         },
         {
             "code": "8071",
@@ -2598,10 +2878,10 @@
             "name": "品安",
             "market": "上櫃",
             "industry": "半導體業",
-            "close": 39.35,
+            "close": 38.6,
             "high": 36.9,
-            "change_percent": 9.0,
-            "osc": -0.23
+            "change_percent": 6.93,
+            "osc": -0.278
         },
         {
             "code": "8101",
@@ -2618,10 +2898,10 @@
             "name": "振樺電",
             "market": "上市",
             "industry": "電腦及週邊設備業",
-            "close": 168.0,
+            "close": 169.0,
             "high": 160.5,
-            "change_percent": 16.26,
-            "osc": -1.486
+            "change_percent": 16.96,
+            "osc": -1.422
         },
         {
             "code": "8234",
@@ -2644,6 +2924,26 @@
             "osc": 8.944
         },
         {
+            "code": "8284",
+            "name": "三竹",
+            "market": "上櫃",
+            "industry": "資訊服務業",
+            "close": 63.2,
+            "high": 63.0,
+            "change_percent": 0.32,
+            "osc": -0.577
+        },
+        {
+            "code": "8354",
+            "name": "冠好",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 13.9,
+            "high": 13.85,
+            "change_percent": 3.35,
+            "osc": -0.402
+        },
+        {
             "code": "8374",
             "name": "羅昇",
             "market": "上市",
@@ -2658,130 +2958,160 @@
             "name": "大國鋼",
             "market": "上櫃",
             "industry": "鋼鐵工業",
-            "close": 53.0,
+            "close": 52.2,
             "high": 51.9,
-            "change_percent": 4.54,
-            "osc": 1.773
+            "change_percent": 2.96,
+            "osc": 1.722
         },
         {
             "code": "8437",
             "name": "大地-KY",
             "market": "上櫃",
             "industry": "其他業",
-            "close": 11.8,
+            "close": 11.9,
             "high": 11.55,
-            "change_percent": 9.26,
-            "osc": 0.031
+            "change_percent": 10.19,
+            "osc": 0.037
+        },
+        {
+            "code": "8442",
+            "name": "威宏-KY",
+            "market": "上市",
+            "industry": "其他業",
+            "close": 41.45,
+            "high": 41.3,
+            "change_percent": 3.88,
+            "osc": -0.121
         },
         {
             "code": "8454",
             "name": "富邦媒",
             "market": "上市",
             "industry": "數位雲端",
-            "close": 230.5,
+            "close": 225.0,
             "high": 211.0,
-            "change_percent": 17.3,
-            "osc": -4.223
+            "change_percent": 14.5,
+            "osc": -4.574
         },
         {
             "code": "8463",
             "name": "潤泰材",
             "market": "上市",
             "industry": "其他業",
-            "close": 20.85,
+            "close": 21.05,
             "high": 20.8,
-            "change_percent": 1.71,
-            "osc": 0.049
+            "change_percent": 2.68,
+            "osc": 0.061
         },
         {
-            "code": "8472",
-            "name": "夠麻吉",
-            "market": "上櫃",
-            "industry": "數位雲端",
-            "close": 66.4,
-            "high": 63.4,
-            "change_percent": 7.44,
-            "osc": -0.113
+            "code": "8467",
+            "name": "波力-KY",
+            "market": "上市",
+            "industry": "運動休閒",
+            "close": 83.2,
+            "high": 81.8,
+            "change_percent": 7.35,
+            "osc": 0.744
         },
         {
             "code": "8478",
             "name": "東哥遊艇",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 113.5,
+            "close": 115.5,
             "high": 112.0,
-            "change_percent": 1.34,
-            "osc": -1.544
+            "change_percent": 3.12,
+            "osc": -1.417
+        },
+        {
+            "code": "8489",
+            "name": "三貝德",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 20.75,
+            "high": 20.7,
+            "change_percent": 0.48,
+            "osc": 0.209
+        },
+        {
+            "code": "8905",
+            "name": "裕國",
+            "market": "上櫃",
+            "industry": "其他業",
+            "close": 38.1,
+            "high": 37.8,
+            "change_percent": 1.87,
+            "osc": 0.336
         },
         {
             "code": "8926",
             "name": "台汽電",
             "market": "上市",
             "industry": "油電燃氣業",
-            "close": 56.2,
+            "close": 54.7,
             "high": 49.0,
-            "change_percent": 17.08,
-            "osc": -0.857
+            "change_percent": 13.96,
+            "osc": -0.952
         },
         {
             "code": "8935",
             "name": "邦泰",
             "market": "上櫃",
             "industry": "其他業",
-            "close": 16.1,
+            "close": 16.3,
             "high": 15.7,
-            "change_percent": 7.69,
-            "osc": -0.225
+            "change_percent": 9.03,
+            "osc": -0.212
         },
         {
             "code": "8937",
             "name": "合騏",
             "market": "上櫃",
             "industry": "其他業",
-            "close": 27.4,
+            "close": 27.9,
             "high": 24.2,
-            "change_percent": 13.22,
-            "osc": 0.397
+            "change_percent": 15.29,
+            "osc": 0.429
         },
         {
             "code": "8938",
             "name": "明安",
             "market": "上櫃",
             "industry": "運動休閒",
-            "close": 42.65,
+            "close": 44.8,
             "high": 42.4,
-            "change_percent": 3.27,
-            "osc": -0.551
+            "change_percent": 8.47,
+            "osc": -0.414
         },
         {
             "code": "8996",
             "name": "高力",
             "market": "上市",
             "industry": "電機機械",
-            "close": 1310.0,
+            "close": 1360.0,
             "high": 1300.0,
-            "change_percent": 7.82,
-            "osc": -37.416
+            "change_percent": 11.93,
+            "osc": -34.225
         },
         {
             "code": "9910",
             "name": "豐泰",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 58.0,
+            "close": 57.4,
             "high": 57.3,
-            "change_percent": 6.03,
-            "osc": -0.516
+            "change_percent": 4.94,
+            "osc": -0.554
         },
         {
             "code": "9914",
             "name": "美利達",
             "market": "上市",
             "industry": "運動休閒",
-            "close": 64.6,
+            "close": 65.0,
             "high": 60.9,
-            "change_percent": 10.43,
-            "osc": -0.459
+            "change_percent": 11.11,
+            "osc": -0.433
         },
         {
             "code": "9921",
@@ -2798,20 +3128,40 @@
             "name": "福興",
             "market": "上市",
             "industry": "居家生活",
-            "close": 37.3,
+            "close": 37.5,
             "high": 37.15,
-            "change_percent": 1.63,
-            "osc": 0.233
+            "change_percent": 2.18,
+            "osc": 0.246
         },
         {
             "code": "9939",
             "name": "宏全",
             "market": "上市",
             "industry": "其他業",
-            "close": 133.5,
+            "close": 131.5,
             "high": 126.5,
-            "change_percent": 7.23,
-            "osc": 0.242
+            "change_percent": 5.62,
+            "osc": 0.115
+        },
+        {
+            "code": "9944",
+            "name": "新麗",
+            "market": "上市",
+            "industry": "其他業",
+            "close": 16.9,
+            "high": 16.85,
+            "change_percent": 1.5,
+            "osc": -0.083
+        },
+        {
+            "code": "9951",
+            "name": "皇田",
+            "market": "上櫃",
+            "industry": "電機機械",
+            "close": 42.55,
+            "high": 42.5,
+            "change_percent": 1.31,
+            "osc": -0.35
         }
     ]
 }
